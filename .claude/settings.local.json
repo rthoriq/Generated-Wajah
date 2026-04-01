@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(curl -sI -L \"https://images.unsplash.com/photo-1584361853901-dd1904bb7987?w=800&q=80\")",
+      "WebFetch(domain:www.pexels.com)",
+      "Bash(curl -sL -o \"contoh_pria_1.jpg\" \"https://images.pexels.com/photos/9718932/pexels-photo-9718932.jpeg?auto=compress&cs=tinysrgb&w=800\" -w \"HTTP %{http_code} - Size: %{size_download} bytes\\\\n\")",
+      "Bash(curl -sL -o \"contoh_wanita_4.jpg\" \"https://images.pexels.com/photos/4079215/pexels-photo-4079215.jpeg?auto=compress&cs=tinysrgb&w=800\" -w \"HTTP %{http_code} - Size: %{size_download} bytes\\\\n\")",
+      "Bash(curl -sL -o \"contoh_pria_2.jpg\" \"https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=800\" -w \"HTTP %{http_code} - Size: %{size_download} bytes\\\\n\")",
+      "WebFetch(domain:www.plasticsurgery.org)"
+    ]
+  }
+}

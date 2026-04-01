@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp",
+        "--allow-unrestricted-file-access",
+        "--browser", "chromium",
+        "--executable-path", "C:/Users/USER/AppData/Local/BraveSoftware/Brave-Browser/Application/brave.exe"
+      ]
+    }
+  }
+}

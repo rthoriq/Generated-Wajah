@@ -1,0 +1,10 @@
+pastikan gambar tidak ada yang sama atau diulang lagi, 
+
+
+
+
+
+untuk bagian dagu, seharusnya hanya memperlihatkan di bagian dagu saja, tapi dari gambar yang kamu berikan, mata, hidung, bibir dan kuping masih terlihat, dan juga pada bagian kuping masih tidak presisi. silahkan perbaiki ulang dan untuk bagian sensor wajah silahkan ikuti dengan contoh yang ada pada file @model muka.pdf (ditutup atau disenonsor dengan kotak berwarna merah), silahkan diperbaiki terlebih dahulu dan jika sudah benar kita baru bisa lanjut ke tahap selanjutnya
+
+
+jidat (rambut), kuping revisi

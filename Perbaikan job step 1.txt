@@ -1,0 +1,9 @@
+Step 1
+Hal yang mau di revisi
+
+- Program code python terkait cropping pada bagian kuping dan rambut
+- bikin dua kategori 
+- folder tersusun
+dari usia 40 - 60
+muda = 
+tua = 
